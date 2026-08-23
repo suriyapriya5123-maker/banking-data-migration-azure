@@ -1,0 +1,5 @@
+account_id,customer_id,account_type,balance
+A001,C001,Savings,50000
+A002,C002,Current,75000
+A003,C003,Savings,120000
+A004,C004,Current,30000
